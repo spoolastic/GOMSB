@@ -1,2 +1,2 @@
-Just a web extension that removes the ai button next to the search bar.
+Just a web extension that removes the youtube ai button thats next to the search bar.
 
