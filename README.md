@@ -1,3 +1,2 @@
-THIS IS A WEB EXTENSION.
+Just a web extension that removes the ai button next to the search bar.
 
-Gomsb stands for get off my search bar. Just a simple js script to remove the yt ai button on the search bar. 
